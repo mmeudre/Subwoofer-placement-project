@@ -54,8 +54,8 @@ def box(xb, yb, zb=0.0, yaw=0.0, tau=0.0, gain=1.0, facecolor='white', on_face=F
 
 
 def geometry():
-    # 5 caisses empilees
-    return [box(0, 0, i*sub_h) for i in range(5)]
+    # 6 caisses empilees
+    return [box(0, 0, i*sub_h) for i in range(6)]
 
 
 def footprint(b):
