@@ -54,9 +54,10 @@ def box(xb, yb, zb=0.0, yaw=0.0, tau=0.0, gain=1.0, facecolor='white', on_face=F
 
 
 def geometry():
-    # 9 caisses sur un demi-cercle de 5 m, tournees vers l'exterieur
+    # 9 caisses sur un demi-cercle de 5 m, tournees vers l'exterieur.
+    # Bombe vers la foule (x > 0) : la concavite est a l'arriere de l'array.
     theta = np.linspace(0, np.pi, 9)
-    return [box(-5*np.sin(t), 5*np.cos(t), yaw=np.degrees(t)+90) for t in theta]
+    return [box(5*np.sin(t), 5*np.cos(t), yaw=90-np.degrees(t)) for t in theta]
 
 
 def footprint(b):
