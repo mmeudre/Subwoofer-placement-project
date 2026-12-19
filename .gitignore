@@ -6,3 +6,7 @@ test_output.txt
 figures/*
 !figures/Processing/
 !figures/Physiques/
+
+# Mesures de la maquette : trop volumineuses, transmises a part
+FRF_Meas/measurements/
+FRF_Meas/measurement scripts/LoudSpk Measurements/
