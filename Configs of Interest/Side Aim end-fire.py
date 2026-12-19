@@ -44,8 +44,8 @@ Z_START = z_ground
 
 # Fan geometry
 n_rows = 1          # lignes cote a cote
-n_front = 3         # caisses en profondeur, array central
-n_side = 2          # caisses en profondeur, arrays lateraux
+n_front = 6         # caisses en profondeur, array central
+n_side = 3          # caisses en profondeur, arrays lateraux
 f_design = 80       # frequence d'accord du rejet arriere [Hz]
 spacing = c/(4*f_design)   # pas end-fire : lambda/4 a f_design (1.07 m)
 side_aim = 0       # ouverture des arrays lateraux [deg]
