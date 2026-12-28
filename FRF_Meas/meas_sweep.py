@@ -11,7 +11,7 @@ here = os.path.dirname(os.path.abspath(__file__))
 # print(sd.query_devices())
 
 """ Point de mesure (placement du pied a 4 micros) """
-point = 49                              # numero du placement du pied, de 1 a 49 (0 = essai a blanc, place comme 1)
+point = 0                              # numero du placement du pied, de 1 a 49 (0 = essai a blanc, place comme 1)
 filename = os.path.join(here, 'measurements', f'meas_point{point}.npz')
 
 # Maillage au sol : n_cells x n_cells cases de cote `cell`, centre sur l'axe du
